@@ -8,9 +8,8 @@
     "url": "https://paperform.com"
   },
   "homepage": "https://paperform.com/mcp/",
-  "repository": "https://github.com/paperform-co/paperform-claude-plugin",
+  "repository": "https://github.com/paperform-co/paperform-claude-submission",
   "license": "MIT",
-  "privacyPolicyUrl": "https://paperform.com/privacy/",
   "keywords": [
     "forms",
     "payments",
